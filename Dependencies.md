@@ -4,8 +4,8 @@
 |Build Tools Version|29.0.3|https://developer.android.com/studio/releases/build-tools|
 |Min SDK Version|23|N/A|
 |Target SDK Version|29|N/A|
-|Gradle Wrapper|6.1.1|https://developer.android.com/studio/releases/gradle-plugin `gradlew wrapper --gradle-version $VERSION --distribution-type all`|
-|Android Gradle Plugin|4.0.0|https://developer.android.com/studio/releases/gradle-plugin|
+|Gradle Wrapper|6.5-milestone-1|https://developer.android.com/studio/releases/gradle-plugin `gradlew wrapper --gradle-version $VERSION --distribution-type all`|
+|Android Gradle Plugin|4.1.0-alpha10|https://developer.android.com/studio/releases/gradle-plugin|
 |Kotlin|1.3.72|https://github.com/JetBrains/kotlin/releases/latest|
 |Dagger 2|2.27|https://github.com/google/dagger/releases/latest|
 |ThreeTenABP|1.2.4|https://github.com/JakeWharton/ThreeTenABP/releases|
