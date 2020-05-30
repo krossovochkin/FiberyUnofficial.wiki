@@ -1,5 +1,9 @@
 |Library|Version|Update Link|
 |-|-|-|
+|Compile SDK Version|29|N/A|
+|Build Tools Version|29.0.2|https://developer.android.com/studio/releases/build-tools|
+|Min SDK Version|23|N/A|
+|Target SDK Version|29|N/A|
 |Android Gradle Plugin|3.6.1|https://developer.android.com/studio/releases/gradle-plugin|
 |Kotlin|1.3.70|https://github.com/JetBrains/kotlin/releases/latest|
 |Dagger 2|2.27|https://github.com/google/dagger/releases/latest|
