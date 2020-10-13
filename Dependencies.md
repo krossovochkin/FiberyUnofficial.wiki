@@ -6,6 +6,7 @@
 |Target SDK Version|30|N/A|
 |Gradle Wrapper|6.6.1|https://developer.android.com/studio/releases/gradle-plugin `gradlew wrapper --gradle-version $VERSION --distribution-type all`|
 |Android Gradle Plugin|4.2.0-alpha13|https://developer.android.com/studio/releases/gradle-plugin|
+|R8|2.1.67|https://mvnrepository.com/artifact/com.android.tools/r8|
 |Kotlin|1.4.10|https://github.com/JetBrains/kotlin/releases/latest|
 |Dagger 2|2.29.1|https://github.com/google/dagger/releases/latest|
 |ThreeTenABP|1.2.4|https://github.com/JakeWharton/ThreeTenABP/releases|
