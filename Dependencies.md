@@ -25,3 +25,5 @@
 |Adapter delegates|4.3.0|https://github.com/sockeqwe/AdapterDelegates/releases/latest|
 |Markwon|4.6.0|https://github.com/noties/Markwon/releases/latest|
 |Detekt|1.14.1|https://github.com/detekt/detekt/releases/latest (Update in root build.gradle)|
+|Facebook SO Loader|0.10.0|https://github.com/facebook/SoLoader/releases/latest|
+|Facebook Flipper|0.88.0|https://github.com/facebook/flipper/releases/latest|
