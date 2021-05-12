@@ -23,6 +23,6 @@
 |Material Components|1.4.0-beta01|https://github.com/material-components/material-components-android/releases/latest|
 |Adapter delegates|4.3.0|https://github.com/sockeqwe/AdapterDelegates/releases/latest|
 |Markwon|4.6.2|https://github.com/noties/Markwon/releases/latest|
-|Detekt|1.17.0-RC2|https://github.com/detekt/detekt/releases/latest (Update in root build.gradle)|
+|Detekt|1.16.0|https://github.com/detekt/detekt/releases/latest (Update in root build.gradle)|
 |Facebook SO Loader|0.10.0|https://github.com/facebook/SoLoader/releases/latest|
 |Facebook Flipper|0.87.0|https://github.com/facebook/flipper/releases/latest|
