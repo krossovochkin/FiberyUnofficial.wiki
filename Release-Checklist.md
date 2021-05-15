@@ -10,29 +10,4 @@ https://github.com/krossovochkin/FiberyUnofficial/blob/master/dependencies.gradl
 - Update Version Name (e.g. "0.9.0")
 
 ## Build Pipeline
-https://github.com/krossovochkin/FiberyUnofficial/actions?query=workflow%3Apipeline
-
-- Push everything to master, verify that build pipeline passes
-
-## Create release APK
-- Build locally, make smoke test
-
-## Create release
-https://github.com/krossovochkin/FiberyUnofficial/releases
-
-- Describe changes with template:
-```
-Added features:
-
-#TicketNumber description
-
-Improvements:
-
-#TicketNumber description
-
-Fixed issues:
-
-#TicketNumber description
-```
-
-- Upload apk file with name `fibery-unofficial-x.x.x.apk`
+https://github.com/krossovochkin/FiberyUnofficial/actions/workflows/release.yml
